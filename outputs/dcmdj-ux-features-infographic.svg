@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070b"/>
+      <stop offset="0.55" stop-color="#10131b"/>
+      <stop offset="1" stop-color="#06080d"/>
+    </linearGradient>
+    <linearGradient id="console" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20252e"/>
+      <stop offset="1" stop-color="#0d1016"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .title{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:48px;fill:#f8fafc}
+      .brand{fill:#ff8a1f}
+      .card-title{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:25px}
+      .card-text{font-family:Arial,Helvetica,sans-serif;font-weight:600;font-size:19px;fill:#e5edf7}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:15px;fill:#aab4c2}
+      .deck-label{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:24px}
+      .button{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:17px;fill:#f8fafc}
+      .flow{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:24px;fill:#f8fafc}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="95" cy="110" r="175" fill="#ff8a1f" opacity="0.05"/>
+  <circle cx="1480" cy="165" r="210" fill="#10c7ff" opacity="0.05"/>
+  <circle cx="920" cy="820" r="260" fill="#7c3aed" opacity="0.04"/>
+
+  <text x="70" y="82" class="title"><tspan class="brand">DCMDJ</tspan> - Trải nghiệm người dùng &amp; tính năng nổi bật</text>
+
+  <!-- Cards left -->
+  <g transform="translate(42 118)">
+    <rect width="365" height="132" rx="14" fill="#0b1118" stroke="#ff8a1f" stroke-width="2"/>
+    <circle cx="58" cy="66" r="38" fill="none" stroke="#ff8a1f" stroke-width="5"/>
+    <circle cx="58" cy="66" r="9" fill="#ff8a1f"/>
+    <line x1="83" y1="42" x2="104" y2="25" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+    <line x1="96" y1="80" x2="120" y2="80" stroke="#ff8a1f" stroke-width="5"/>
+    <text x="135" y="45" class="card-title" fill="#ff8a1f">1. Biểu diễn DJ trực tiếp</text>
+    <text x="135" y="76" class="card-text">Dual Deck A/B, Play/Pause,</text>
+    <text x="135" y="102" class="card-text">CUE, SYNC, Pitch</text>
+  </g>
+  <g transform="translate(42 274)">
+    <rect width="365" height="132" rx="14" fill="#071318" stroke="#12d8ff" stroke-width="2"/>
+    <line x1="42" y1="36" x2="42" y2="102" stroke="#12d8ff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="76" y1="26" x2="76" y2="112" stroke="#12d8ff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="110" y1="40" x2="110" y2="98" stroke="#12d8ff" stroke-width="5" stroke-linecap="round"/>
+    <rect x="30" y="67" width="24" height="7" rx="3" fill="#e5edf7"/>
+    <rect x="64" y="49" width="24" height="7" rx="3" fill="#e5edf7"/>
+    <rect x="98" y="75" width="24" height="7" rx="3" fill="#e5edf7"/>
+    <text x="135" y="45" class="card-title" fill="#12d8ff">2. Mix nhạc</text>
+    <text x="135" y="76" class="card-text">Crossfader, Filter Mix,</text>
+    <text x="135" y="102" class="card-text">EQ LOW/MID/HI, Channel Fader</text>
+  </g>
+  <g transform="translate(42 430)">
+    <rect width="365" height="132" rx="14" fill="#0a1510" stroke="#8de35b" stroke-width="2"/>
+    <circle cx="72" cy="66" r="43" fill="none" stroke="#8de35b" stroke-width="5"/>
+    <polyline points="28,68 42,68 50,42 60,93 72,51 82,82 94,35 108,68 122,68" fill="none" stroke="#8de35b" stroke-width="4" stroke-linecap="round"/>
+    <text x="135" y="45" class="card-title" fill="#8de35b">3. Waveform &amp; Timeline</text>
+    <text x="135" y="76" class="card-text">Mini waveform, Main waveform,</text>
+    <text x="135" y="102" class="card-text">Seek, Zoom, Beat grid</text>
+  </g>
+  <g transform="translate(42 586)">
+    <rect width="470" height="132" rx="14" fill="#130d1c" stroke="#c05cff" stroke-width="2"/>
+    <path d="M75 25 L94 67 L139 69 L102 94 L115 128 L76 106 L38 128 L51 94 L15 69 L60 67 Z" fill="#c05cff" opacity="0.9"/>
+    <text x="150" y="45" class="card-title" fill="#c05cff">7. FX biểu diễn</text>
+    <text x="150" y="76" class="card-text">Pad FX, Combo FX XY, Echo,</text>
+    <text x="150" y="102" class="card-text">Sweep, Flanger, Trans</text>
+  </g>
+
+  <!-- Cards right -->
+  <g transform="translate(1192 118)">
+    <rect width="365" height="132" rx="14" fill="#071218" stroke="#43b7ff" stroke-width="2"/>
+    <path d="M42 92 V42 h40 l14 16 h70 v34 a18 18 0 0 1 -18 18 H60 a18 18 0 0 1 -18 -18Z" fill="#133f69" stroke="#43b7ff" stroke-width="3"/>
+    <text x="138" y="45" class="card-title" fill="#43b7ff">4. Thư viện nhạc</text>
+    <text x="138" y="76" class="card-text">Tìm kiếm, thêm MP3/WAV/</text>
+    <text x="138" y="102" class="card-text">FLAC/AAC/M4A, load Deck A/B</text>
+  </g>
+  <g transform="translate(1192 274)">
+    <rect width="365" height="132" rx="14" fill="#0d170c" stroke="#94e35b" stroke-width="2"/>
+    <circle cx="72" cy="58" r="39" fill="none" stroke="#94e35b" stroke-width="6"/>
+    <line x1="103" y1="89" x2="132" y2="118" stroke="#94e35b" stroke-width="11" stroke-linecap="round"/>
+    <rect x="53" y="70" width="10" height="18" fill="#94e35b"/>
+    <rect x="70" y="58" width="10" height="30" fill="#94e35b"/>
+    <rect x="87" y="43" width="10" height="45" fill="#94e35b"/>
+    <text x="138" y="45" class="card-title" fill="#94e35b">5. Phân tích track</text>
+    <text x="138" y="76" class="card-text">BPM, Key, Waveform cache,</text>
+    <text x="138" y="102" class="card-text">Beat grid, xử lý nền</text>
+  </g>
+  <g transform="translate(1192 430)">
+    <rect width="365" height="132" rx="14" fill="#171306" stroke="#ffcc36" stroke-width="2"/>
+    <g fill="none" stroke="#ffcc36" stroke-width="4">
+      <rect x="42" y="35" width="28" height="28" rx="5"/><rect x="82" y="35" width="28" height="28" rx="5"/><rect x="122" y="35" width="28" height="28" rx="5"/>
+      <rect x="42" y="78" width="28" height="28" rx="5"/><rect x="82" y="78" width="28" height="28" rx="5"/><rect x="122" y="78" width="28" height="28" rx="5"/>
+    </g>
+    <text x="178" y="45" class="card-title" fill="#ffcc36">6. Hot Cue</text>
+    <text x="178" y="76" class="card-text">8 cue A-H, đặt cue, nhảy cue,</text>
+    <text x="178" y="102" class="card-text">xóa cue, marker màu</text>
+  </g>
+  <g transform="translate(588 604)">
+    <rect width="420" height="114" rx="14" fill="#170c0d" stroke="#ff4343" stroke-width="2"/>
+    <circle cx="62" cy="57" r="42" fill="none" stroke="#f8fafc" stroke-width="5"/>
+    <circle cx="62" cy="57" r="26" fill="#ff3434"/>
+    <text x="120" y="42" class="card-title" fill="#ff4343">8. Ghi âm bản mix</text>
+    <text x="120" y="73" class="card-text">REC WAV, danh sách bản ghi,</text>
+    <text x="120" y="99" class="card-text">lưu Downloads, load lại Deck A</text>
+  </g>
+
+  <!-- Console -->
+  <g transform="translate(440 116)" filter="url(#shadow)">
+    <rect width="720" height="468" rx="22" fill="url(#console)" stroke="#384253" stroke-width="3"/>
+    <line x1="342" y1="18" x2="342" y2="450" stroke="#384253" stroke-width="2"/>
+    <line x1="378" y1="18" x2="378" y2="450" stroke="#384253" stroke-width="2"/>
+
+    <text x="112" y="37" class="deck-label" fill="#ff8a1f">DECK A</text>
+    <text x="548" y="37" class="deck-label" fill="#12d8ff">DECK B</text>
+
+    <rect x="28" y="56" width="280" height="64" rx="6" fill="#080c12" stroke="#263241"/>
+    <polyline points="36,88 48,86 60,91 72,84 84,93 96,78 108,95 120,74 132,92 144,80 156,91 168,76 180,94 192,84 204,89 216,81 228,93 240,82 252,88 264,86 296,88" fill="none" stroke="#ff8a1f" stroke-width="3"/>
+    <rect x="412" y="56" width="280" height="64" rx="6" fill="#080c12" stroke="#263241"/>
+    <polyline points="420,88 432,85 444,90 456,82 468,94 480,77 492,96 504,80 516,91 528,76 540,94 552,84 564,89 576,81 588,93 600,82 612,88 624,86 680,88" fill="none" stroke="#12d8ff" stroke-width="3"/>
+
+    <g transform="translate(56 152)">
+      <circle cx="100" cy="100" r="88" fill="#10151d" stroke="#ff8a1f" stroke-width="5"/>
+      <circle cx="100" cy="100" r="48" fill="#1f2630" stroke="#5b6574"/>
+      <text x="88" y="111" font-family="Arial" font-size="42" font-weight="800" fill="#ff8a1f">A</text>
+    </g>
+    <g transform="translate(476 152)">
+      <circle cx="100" cy="100" r="88" fill="#10151d" stroke="#12d8ff" stroke-width="5"/>
+      <circle cx="100" cy="100" r="48" fill="#1f2630" stroke="#5b6574"/>
+      <text x="88" y="111" font-family="Arial" font-size="42" font-weight="800" fill="#12d8ff">B</text>
+    </g>
+
+    <g transform="translate(330 68)">
+      <text x="17" y="0" class="small">LOW</text><text x="82" y="0" class="small">MID</text><text x="145" y="0" class="small">HI</text>
+      <g fill="#111820" stroke="#8d98a8" stroke-width="2">
+        <circle cx="30" cy="36" r="16"/><circle cx="95" cy="36" r="16"/><circle cx="160" cy="36" r="16"/>
+        <circle cx="30" cy="92" r="16"/><circle cx="95" cy="92" r="16"/><circle cx="160" cy="92" r="16"/>
+      </g>
+      <text x="72" y="156" font-family="Arial" font-size="17" font-weight="800" fill="#ffcc36">FILTER</text>
+      <line x1="28" y1="185" x2="162" y2="185" stroke="#ffcc36" stroke-width="4"/>
+      <circle cx="95" cy="185" r="14" fill="#0b1016" stroke="#ffcc36" stroke-width="4"/>
+      <text x="42" y="246" class="small" fill="#ff8a1f">A</text><text x="145" y="246" class="small" fill="#12d8ff">B</text>
+      <line x1="30" y1="264" x2="160" y2="264" stroke="#536070" stroke-width="5"/>
+      <rect x="90" y="246" width="12" height="36" rx="4" fill="#f8fafc"/>
+    </g>
+
+    <g transform="translate(42 383)">
+      <text x="114" y="-12" class="small" fill="#e5edf7">HOT CUE</text>
+      <g fill="#111820" stroke="#ff8a1f" stroke-width="2">
+        <rect x="0" y="0" width="58" height="32" rx="4"/><rect x="70" y="0" width="58" height="32" rx="4"/><rect x="140" y="0" width="58" height="32" rx="4"/><rect x="210" y="0" width="58" height="32" rx="4"/>
+        <rect x="0" y="42" width="58" height="32" rx="4"/><rect x="70" y="42" width="58" height="32" rx="4"/><rect x="140" y="42" width="58" height="32" rx="4"/><rect x="210" y="42" width="58" height="32" rx="4"/>
+      </g>
+      <text x="22" y="22" class="button">A</text><text x="92" y="22" class="button">B</text><text x="162" y="22" class="button">C</text><text x="232" y="22" class="button">D</text>
+      <text x="22" y="64" class="button">E</text><text x="92" y="64" class="button">F</text><text x="162" y="64" class="button">G</text><text x="232" y="64" class="button">H</text>
+    </g>
+    <g transform="translate(412 383)">
+      <text x="114" y="-12" class="small" fill="#e5edf7">HOT CUE</text>
+      <g fill="#111820" stroke="#12d8ff" stroke-width="2">
+        <rect x="0" y="0" width="58" height="32" rx="4"/><rect x="70" y="0" width="58" height="32" rx="4"/><rect x="140" y="0" width="58" height="32" rx="4"/><rect x="210" y="0" width="58" height="32" rx="4"/>
+        <rect x="0" y="42" width="58" height="32" rx="4"/><rect x="70" y="42" width="58" height="32" rx="4"/><rect x="140" y="42" width="58" height="32" rx="4"/><rect x="210" y="42" width="58" height="32" rx="4"/>
+      </g>
+      <text x="22" y="22" class="button">A</text><text x="92" y="22" class="button">B</text><text x="162" y="22" class="button">C</text><text x="232" y="22" class="button">D</text>
+      <text x="22" y="64" class="button">E</text><text x="92" y="64" class="button">F</text><text x="162" y="64" class="button">G</text><text x="232" y="64" class="button">H</text>
+    </g>
+  </g>
+
+  <!-- Flow footer -->
+  <g transform="translate(42 770)">
+    <rect width="1515" height="90" rx="18" fill="#0a0f16" stroke="#364154" stroke-width="2"/>
+    <text x="38" y="56" font-family="Arial" font-weight="800" font-size="30" fill="#43b7ff">Luồng chính:</text>
+    <text x="260" y="56" class="flow">Thêm nhạc</text>
+    <text x="440" y="57" class="flow" fill="#9aa6b7">→</text>
+    <text x="520" y="56" class="flow">Phân tích</text>
+    <text x="690" y="57" class="flow" fill="#9aa6b7">→</text>
+    <text x="765" y="56" class="flow">Load Deck</text>
+    <text x="955" y="57" class="flow" fill="#9aa6b7">→</text>
+    <text x="1035" y="56" class="flow">Mix/FX</text>
+    <text x="1180" y="57" class="flow" fill="#9aa6b7">→</text>
+    <text x="1255" y="56" class="flow">Ghi âm</text>
+    <circle cx="1396" cy="45" r="27" fill="none" stroke="#ff4343" stroke-width="5"/>
+    <circle cx="1396" cy="45" r="16" fill="#ff3434"/>
+  </g>
+</svg>

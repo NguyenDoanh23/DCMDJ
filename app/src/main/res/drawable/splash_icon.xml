@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash screen icon: DJ headphone + waveform, centered in 288×288dp canvas -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!-- Headphone arc -->
+    <path
+        android:strokeColor="#00D4FF"
+        android:strokeWidth="10"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M72,154 L72,132 C72,90 104,58 144,58 C184,58 216,90 216,132 L216,154"/>
+
+    <!-- Left ear cup -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M56,142 C56,132 64,124 72,124 L72,172 C64,172 56,164 56,154 Z"/>
+
+    <!-- Right ear cup -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M216,124 C224,124 232,132 232,142 L232,154 C232,164 224,172 216,172 L216,124 Z"/>
+
+    <!-- Waveform bars -->
+    <path android:fillColor="#FF6B00"  android:pathData="M104,214 L104,194 L114,194 L114,214 Z"/>
+    <path android:fillColor="#00D4FF"  android:pathData="M118,214 L118,178 L128,178 L128,214 Z"/>
+    <path android:fillColor="#FFFFFF"  android:pathData="M132,214 L132,166 L142,166 L142,214 Z"/>
+    <path android:fillColor="#FFFFFF"  android:pathData="M146,214 L146,166 L156,166 L156,214 Z"/>
+    <path android:fillColor="#00D4FF"  android:pathData="M160,214 L160,178 L170,178 L170,214 Z"/>
+    <path android:fillColor="#FF6B00"  android:pathData="M174,214 L174,194 L184,194 L184,214 Z"/>
+</vector>

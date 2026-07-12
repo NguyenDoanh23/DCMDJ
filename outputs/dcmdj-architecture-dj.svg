@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Kiến trúc dự án DCMDJ</title>
+  <desc id="desc">Sơ đồ kiến trúc ngắn gọn của ứng dụng Android DJ DCMDJ theo phong cách bàn mixer DJ.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10131c"/>
+      <stop offset="0.55" stop-color="#171821"/>
+      <stop offset="1" stop-color="#0b0f14"/>
+    </linearGradient>
+    <linearGradient id="deckA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26d9ff"/>
+      <stop offset="1" stop-color="#1877ff"/>
+    </linearGradient>
+    <linearGradient id="deckB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6bd6"/>
+      <stop offset="1" stop-color="#ff8a2a"/>
+    </linearGradient>
+    <linearGradient id="center" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34e89e"/>
+      <stop offset="1" stop-color="#f5d742"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e9eef8"/>
+    </marker>
+    <style>
+      .title { font: 800 42px Arial, sans-serif; fill: #f7fbff; letter-spacing: 0; }
+      .subtitle { font: 500 18px Arial, sans-serif; fill: #aeb8cc; }
+      .label { font: 800 18px Arial, sans-serif; fill: #ffffff; letter-spacing: 0; }
+      .small { font: 500 14px Arial, sans-serif; fill: #d8deeb; }
+      .tiny { font: 500 12px Arial, sans-serif; fill: #9ea9bd; }
+      .box { fill: #202532; stroke: #3a4258; stroke-width: 1.5; rx: 18; }
+      .boxA { fill: #182d3a; stroke: #26d9ff; stroke-width: 2; rx: 18; }
+      .boxB { fill: #351d31; stroke: #ff72c7; stroke-width: 2; rx: 18; }
+      .boxC { fill: #222c24; stroke: #68e693; stroke-width: 2; rx: 18; }
+      .line { stroke: #e9eef8; stroke-width: 2.5; fill: none; marker-end: url(#arrow); opacity: 0.88; }
+      .softLine { stroke: #7f8da8; stroke-width: 2; fill: none; marker-end: url(#arrow); opacity: 0.7; }
+      .chip { fill: #111722; stroke: #475268; stroke-width: 1; rx: 10; }
+      .accentA { fill: url(#deckA); }
+      .accentB { fill: url(#deckB); }
+      .accentC { fill: url(#center); }
+    </style>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <g opacity="0.18">
+    <path d="M80 760 C220 700 330 820 470 760 S730 705 860 760 1130 822 1320 740" stroke="#26d9ff" stroke-width="3" fill="none"/>
+    <path d="M70 800 C240 720 370 850 540 790 S790 720 980 790 1180 850 1330 790" stroke="#ff6bd6" stroke-width="3" fill="none"/>
+  </g>
+
+  <text x="70" y="75" class="title">DCMDJ - Kiến trúc dự án</text>
+  <text x="72" y="108" class="subtitle">Android DJ app: Compose UI + MVVM + Room/WorkManager + Native C++ Oboe/AAudio</text>
+
+  <g transform="translate(75 155)">
+    <rect class="boxA" width="330" height="575"/>
+    <circle cx="165" cy="145" r="108" fill="#101722" stroke="url(#deckA)" stroke-width="5" filter="url(#glow)"/>
+    <circle cx="165" cy="145" r="76" fill="none" stroke="#2f3b4c" stroke-width="16"/>
+    <circle cx="165" cy="145" r="24" fill="url(#deckA)"/>
+    <text x="32" y="330" class="label">1. Giao diện DJ</text>
+    <text x="32" y="362" class="small">Jetpack Compose</text>
+    <text x="32" y="386" class="small">DJMainScreen, components</text>
+    <text x="32" y="410" class="small">Waveform renderer/cache</text>
+    <rect x="32" y="445" width="266" height="84" class="chip"/>
+    <text x="50" y="478" class="small">Người dùng thao tác:</text>
+    <text x="50" y="502" class="tiny">Play, cue, sync, filter, FX, record</text>
+  </g>
+
+  <g transform="translate(535 155)">
+    <rect class="boxC" width="330" height="575"/>
+    <rect x="42" y="48" width="246" height="92" class="chip"/>
+    <text x="64" y="84" class="label">2. DJViewModel</text>
+    <text x="64" y="112" class="small">StateFlow + Hilt</text>
+
+    <rect x="42" y="180" width="246" height="92" class="chip"/>
+    <text x="64" y="216" class="label">3. Repository</text>
+    <text x="64" y="244" class="small">TrackRepository</text>
+
+    <rect x="42" y="312" width="246" height="116" class="chip"/>
+    <text x="64" y="348" class="label">4. Dữ liệu</text>
+    <text x="64" y="376" class="small">Room DB</text>
+    <text x="64" y="400" class="small">MediaStore Scanner</text>
+
+    <rect x="42" y="468" width="246" height="72" class="chip"/>
+    <text x="64" y="502" class="label">5. Nền</text>
+    <text x="64" y="530" class="small">WorkManager phân tích nhạc</text>
+
+    <line x1="165" y1="140" x2="165" y2="180" class="softLine"/>
+    <line x1="165" y1="272" x2="165" y2="312" class="softLine"/>
+    <line x1="165" y1="428" x2="165" y2="468" class="softLine"/>
+  </g>
+
+  <g transform="translate(995 155)">
+    <rect class="boxB" width="330" height="575"/>
+    <circle cx="165" cy="145" r="108" fill="#15121a" stroke="url(#deckB)" stroke-width="5" filter="url(#glow)"/>
+    <circle cx="165" cy="145" r="76" fill="none" stroke="#46374a" stroke-width="16"/>
+    <circle cx="165" cy="145" r="24" fill="url(#deckB)"/>
+    <text x="32" y="330" class="label">6. Audio native</text>
+    <text x="32" y="362" class="small">AudioEngine / AnalysisEngine JNI</text>
+    <text x="32" y="386" class="small">C++17 dcmdj_engine.so</text>
+    <text x="32" y="410" class="small">DeckPlayer A/B, Mixer, DSP/FX</text>
+    <rect x="32" y="445" width="266" height="84" class="chip"/>
+    <text x="50" y="478" class="small">Đầu ra:</text>
+    <text x="50" y="502" class="tiny">Oboe/AAudio, loa, ghi WAV mix</text>
+  </g>
+
+  <path d="M405 410 C455 410 485 260 535 245" class="line"/>
+  <text x="432" y="248" class="tiny">sự kiện UI</text>
+  <path d="M535 525 C470 525 455 500 405 500" class="softLine"/>
+  <text x="426" y="548" class="tiny">state cập nhật màn hình</text>
+
+  <path d="M865 245 C915 260 945 330 995 330" class="line"/>
+  <text x="897" y="284" class="tiny">lệnh phát/mix</text>
+  <path d="M865 525 C920 525 940 458 995 458" class="line"/>
+  <text x="890" y="548" class="tiny">decode, waveform, BPM/key</text>
+  <path d="M995 585 C940 615 915 640 865 625" class="softLine"/>
+  <text x="900" y="640" class="tiny">cache kết quả phân tích</text>
+
+  <g transform="translate(260 775)">
+    <rect x="0" y="0" width="880" height="70" class="box"/>
+    <rect x="34" y="22" width="160" height="26" class="accentA" rx="13"/>
+    <rect x="720" y="22" width="126" height="26" class="accentB" rx="13"/>
+    <rect x="360" y="15" width="160" height="40" class="accentC" rx="20"/>
+    <text x="52" y="41" class="tiny" fill="#061017">Deck A</text>
+    <text x="755" y="41" class="tiny" fill="#180814">Deck B</text>
+    <text x="392" y="40" class="tiny" fill="#101414">Crossfader / Mixer</text>
+    <line x1="214" y1="35" x2="340" y2="35" stroke="#aeb8cc" stroke-width="4"/>
+    <line x1="540" y1="35" x2="700" y2="35" stroke="#aeb8cc" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(70 825)">
+    <text class="tiny">Mô tả ngắn: UI gửi thao tác vào ViewModel; ViewModel điều phối dữ liệu và audio. Repository lưu track/cache bằng Room, WorkManager chạy phân tích nền. Phần phát/mix realtime chạy qua JNI sang C++ Oboe/AAudio.</text>
+  </g>
+</svg>

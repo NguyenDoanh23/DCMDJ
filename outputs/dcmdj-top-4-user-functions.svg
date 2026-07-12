@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">DCMDJ - 4 chức năng tốt nhất theo người dùng</title>
+  <desc id="desc">Infographic phân tích 4 nhóm người dùng và chức năng phù hợp nhất trong ứng dụng DCMDJ.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="0.5" stop-color="#1b2b34"/>
+      <stop offset="1" stop-color="#243b4a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <style>
+      .font { font-family: Inter, Segoe UI, Arial, sans-serif; }
+      .title { font-size: 54px; font-weight: 850; letter-spacing: 0; }
+      .subtitle { font-size: 27px; font-weight: 500; fill: #c8d3dc; }
+      .label { font-size: 21px; font-weight: 750; letter-spacing: 0; }
+      .cardTitle { font-size: 32px; font-weight: 850; letter-spacing: 0; }
+      .body { font-size: 25px; font-weight: 500; letter-spacing: 0; }
+      .best { font-size: 22px; font-weight: 800; letter-spacing: 0; }
+      .flow { font-size: 25px; font-weight: 650; letter-spacing: 0; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <path d="M0 116 C170 64 338 130 508 82 C704 26 817 82 992 61 C1195 36 1352 61 1600 18 L1600 0 L0 0 Z" fill="#2a5161" opacity="0.42"/>
+  <path d="M0 785 C178 730 366 806 565 750 C761 695 939 795 1115 735 C1300 672 1442 715 1600 674 L1600 900 L0 900 Z" fill="#15242d" opacity="0.7"/>
+
+  <text x="72" y="90" class="font title" fill="#ffffff">DCMDJ - 4 chức năng tốt nhất theo người dùng</text>
+  <text x="76" y="136" class="font subtitle">Phân theo hành vi sử dụng thực tế: chuẩn bị nhạc, biểu diễn, điều khiển mix và lưu lại bản mix.</text>
+
+  <g transform="translate(70 185)" filter="url(#shadow)">
+    <rect x="0" y="0" width="700" height="270" rx="8" fill="#f7fbff"/>
+    <rect x="0" y="0" width="16" height="270" rx="8" fill="#16a085"/>
+    <circle cx="94" cy="90" r="45" fill="#dff7ef"/>
+    <path d="M72 93 h44 M72 76 h44 M72 110 h31" stroke="#16a085" stroke-width="11" stroke-linecap="round"/>
+    <text x="168" y="58" class="font label" fill="#0f766e">NGƯỜI MỚI / NGƯỜI CHUẨN BỊ SET</text>
+    <text x="168" y="103" class="font cardTitle" fill="#101820">Thư viện nhạc + Load Deck</text>
+    <text x="168" y="146" class="font body" fill="#334155">Tìm bài, thêm nhạc, chọn nhanh Deck A/B.</text>
+    <text x="168" y="183" class="font body" fill="#334155">Giảm thời gian chuẩn bị trước khi mix.</text>
+    <rect x="168" y="207" width="388" height="38" rx="6" fill="#dff7ef"/>
+    <text x="185" y="233" class="font best" fill="#0f766e">Tốt nhất khi cần vào bài nhanh</text>
+  </g>
+
+  <g transform="translate(830 185)" filter="url(#shadow)">
+    <rect x="0" y="0" width="700" height="270" rx="8" fill="#f7fbff"/>
+    <rect x="0" y="0" width="16" height="270" rx="8" fill="#e67e22"/>
+    <circle cx="96" cy="90" r="45" fill="#fff1df"/>
+    <path d="M63 92 C87 48 113 136 137 92" fill="none" stroke="#e67e22" stroke-width="10" stroke-linecap="round"/>
+    <path d="M67 116 H132" stroke="#e67e22" stroke-width="9" stroke-linecap="round"/>
+    <text x="168" y="58" class="font label" fill="#b45309">DJ BIỂU DIỄN TRỰC TIẾP</text>
+    <text x="168" y="103" class="font cardTitle" fill="#101820">Waveform + Timeline</text>
+    <text x="168" y="146" class="font body" fill="#334155">Nhìn vị trí nhạc, nhịp, đoạn chuyển</text>
+    <text x="168" y="183" class="font body" fill="#334155">và cue để canh drop chính xác.</text>
+    <rect x="168" y="202" width="430" height="54" rx="6" fill="#fff1df"/>
+    <text x="185" y="225" class="font best" fill="#b45309">Tốt nhất khi cần kiểm soát</text>
+    <text x="185" y="249" class="font best" fill="#b45309">bài đang chạy</text>
+  </g>
+
+  <g transform="translate(70 490)" filter="url(#shadow)">
+    <rect x="0" y="0" width="700" height="270" rx="8" fill="#f7fbff"/>
+    <rect x="0" y="0" width="16" height="270" rx="8" fill="#3b82f6"/>
+    <circle cx="96" cy="90" r="45" fill="#e8f1ff"/>
+    <rect x="61" y="80" width="70" height="19" rx="5" fill="#3b82f6"/>
+    <circle cx="96" cy="89" r="15" fill="#f7fbff"/>
+    <path d="M57 118 H135 M96 63 V71" stroke="#3b82f6" stroke-width="9" stroke-linecap="round"/>
+    <text x="168" y="58" class="font label" fill="#1d4ed8">NGƯỜI MIX NHẠC / TẠO CHUYỂN CẢNH</text>
+    <text x="168" y="103" class="font cardTitle" fill="#101820">Mixer + Crossfader</text>
+    <text x="168" y="146" class="font body" fill="#334155">Điều chỉnh volume, EQ, gain</text>
+    <text x="168" y="183" class="font body" fill="#334155">và chuyển Deck A/B mượt hơn.</text>
+    <rect x="168" y="207" width="410" height="38" rx="6" fill="#e8f1ff"/>
+    <text x="185" y="233" class="font best" fill="#1d4ed8">Tốt nhất khi phối hai bài với nhau</text>
+  </g>
+
+  <g transform="translate(830 490)" filter="url(#shadow)">
+    <rect x="0" y="0" width="700" height="270" rx="8" fill="#f7fbff"/>
+    <rect x="0" y="0" width="16" height="270" rx="8" fill="#c026d3"/>
+    <circle cx="96" cy="90" r="45" fill="#fae8ff"/>
+    <rect x="64" y="63" width="64" height="64" rx="12" fill="#c026d3"/>
+    <circle cx="96" cy="95" r="17" fill="#f7fbff"/>
+    <path d="M96 44 V60 M96 129 V145 M46 94 H62 M130 94 H146" stroke="#c026d3" stroke-width="8" stroke-linecap="round"/>
+    <text x="168" y="58" class="font label" fill="#a21caf">NGƯỜI SÁNG TẠO / LƯU SẢN PHẨM</text>
+    <text x="168" y="103" class="font cardTitle" fill="#101820">FX + Ghi âm bản mix</text>
+    <text x="168" y="146" class="font body" fill="#334155">Thêm hiệu ứng biểu diễn</text>
+    <text x="168" y="183" class="font body" fill="#334155">và lưu lại phiên mix để chia sẻ.</text>
+    <rect x="168" y="207" width="430" height="38" rx="6" fill="#fae8ff"/>
+    <text x="185" y="233" class="font best" fill="#a21caf">Tốt nhất khi muốn tạo dấu ấn riêng</text>
+  </g>
+
+  <g transform="translate(225 800)">
+    <rect x="0" y="0" width="1150" height="58" rx="8" fill="#ffffff" opacity="0.11"/>
+    <text x="34" y="37" class="font flow" fill="#edf6ff">Luồng đề xuất:</text>
+    <text x="232" y="37" class="font flow" fill="#ffffff">Thư viện nhạc → Waveform → Mixer/Crossfader → FX/Ghi âm</text>
+  </g>
+</svg>

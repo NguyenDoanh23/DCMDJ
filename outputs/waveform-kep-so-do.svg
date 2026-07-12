@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.45" stop-color="#84cc16"/>
+      <stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+    <style>
+      .title { font: 700 46px Arial, sans-serif; fill: #f8fafc; }
+      .subtitle { font: 400 24px Arial, sans-serif; fill: #cbd5e1; }
+      .panel-title { font: 700 26px Arial, sans-serif; fill: #f8fafc; }
+      .label { font: 700 21px Arial, sans-serif; fill: #e5e7eb; }
+      .small { font: 400 18px Arial, sans-serif; fill: #cbd5e1; }
+      .tiny { font: 700 16px Arial, sans-serif; fill: #0f172a; }
+      .card { fill: #243244; stroke: #475569; stroke-width: 2; rx: 22; }
+      .mini { fill: #334155; stroke: #64748b; stroke-width: 2; rx: 16; }
+      .grid { stroke: #94a3b8; stroke-width: 2; opacity: 0.32; }
+      .bar { stroke: #f8fafc; stroke-width: 4; opacity: 0.45; }
+      .playhead { stroke: #ffffff; stroke-width: 8; }
+      .arrow { stroke: #93c5fd; stroke-width: 4; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#93c5fd"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <text x="800" y="72" text-anchor="middle" class="title">Sơ đồ chức năng Waveform kép</text>
+  <text x="800" y="112" text-anchor="middle" class="subtitle">Hiển thị đồng thời Deck A và Deck B để căn beat, theo dõi năng lượng và kiểm soát điểm phát</text>
+
+  <rect x="88" y="160" width="674" height="465" class="card" filter="url(#shadow)"/>
+  <text x="425" y="205" text-anchor="middle" class="panel-title">1. Waveform ngang</text>
+  <text x="425" y="236" text-anchor="middle" class="small">Deck A ở trên - Deck B ở dưới</text>
+
+  <rect x="145" y="275" width="560" height="120" rx="14" fill="#111827" stroke="#64748b" stroke-width="2"/>
+  <rect x="145" y="410" width="560" height="120" rx="14" fill="#111827" stroke="#64748b" stroke-width="2"/>
+  <text x="180" y="302" class="label">A</text>
+  <text x="180" y="438" class="label">B</text>
+
+  <g>
+    <line x1="235" y1="275" x2="235" y2="395" class="grid"/>
+    <line x1="325" y1="275" x2="325" y2="395" class="grid"/>
+    <line x1="425" y1="275" x2="425" y2="395" class="bar"/>
+    <line x1="525" y1="275" x2="525" y2="395" class="grid"/>
+    <line x1="615" y1="275" x2="615" y2="395" class="grid"/>
+    <path d="M170 335 C205 292, 238 373, 270 322 S334 314, 370 342 S430 381, 468 318 S530 293, 568 344 S640 367, 680 319" stroke="url(#waveA)" stroke-width="22" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <line x1="235" y1="410" x2="235" y2="530" class="grid"/>
+    <line x1="325" y1="410" x2="325" y2="530" class="grid"/>
+    <line x1="425" y1="410" x2="425" y2="530" class="bar"/>
+    <line x1="525" y1="410" x2="525" y2="530" class="grid"/>
+    <line x1="615" y1="410" x2="615" y2="530" class="grid"/>
+    <path d="M170 470 C208 510, 245 430, 284 486 S354 498, 394 454 S464 428, 504 482 S572 518, 612 458 S652 439, 680 492" stroke="url(#waveB)" stroke-width="22" fill="none" stroke-linecap="round"/>
+  </g>
+  <line x1="425" y1="260" x2="425" y2="545" class="playhead"/>
+  <rect x="350" y="548" width="150" height="36" rx="18" fill="#ffffff"/>
+  <text x="425" y="572" text-anchor="middle" class="tiny">Playhead cố định</text>
+
+  <rect x="838" y="160" width="674" height="465" class="card" filter="url(#shadow)"/>
+  <text x="1175" y="205" text-anchor="middle" class="panel-title">2. Waveform dọc - chế độ WeDJ</text>
+  <text x="1175" y="236" text-anchor="middle" class="small">Deck A bên trái - Deck B bên phải</text>
+
+  <rect x="922" y="285" width="225" height="275" rx="14" fill="#111827" stroke="#64748b" stroke-width="2"/>
+  <rect x="1203" y="285" width="225" height="275" rx="14" fill="#111827" stroke="#64748b" stroke-width="2"/>
+  <text x="942" y="318" class="label">A</text>
+  <text x="1223" y="318" class="label">B</text>
+
+  <g>
+    <line x1="922" y1="345" x2="1147" y2="345" class="grid"/>
+    <line x1="922" y1="405" x2="1147" y2="405" class="grid"/>
+    <line x1="922" y1="465" x2="1147" y2="465" class="bar"/>
+    <line x1="922" y1="525" x2="1147" y2="525" class="grid"/>
+    <path d="M1035 540 C995 510, 1080 482, 1026 450 S984 392, 1042 368 S1087 328, 1028 305" stroke="url(#waveA)" stroke-width="28" fill="none" stroke-linecap="round"/>
+  </g>
+  <g>
+    <line x1="1203" y1="345" x2="1428" y2="345" class="grid"/>
+    <line x1="1203" y1="405" x2="1428" y2="405" class="grid"/>
+    <line x1="1203" y1="465" x2="1428" y2="465" class="bar"/>
+    <line x1="1203" y1="525" x2="1428" y2="525" class="grid"/>
+    <path d="M1315 540 C1360 505, 1280 478, 1324 445 S1372 390, 1304 360 S1275 324, 1338 304" stroke="url(#waveB)" stroke-width="28" fill="none" stroke-linecap="round"/>
+  </g>
+  <line x1="900" y1="465" x2="1450" y2="465" class="playhead"/>
+  <rect x="1105" y="575" width="140" height="36" rx="18" fill="#ffffff"/>
+  <text x="1175" y="599" text-anchor="middle" class="tiny">Điểm phát</text>
+
+  <path d="M790 390 C820 390, 812 390, 838 390" class="arrow"/>
+  <text x="800" y="360" text-anchor="middle" class="small">Có thể đổi chế độ</text>
+
+  <rect x="115" y="675" width="310" height="120" class="mini"/>
+  <text x="270" y="715" text-anchor="middle" class="label">Zoom động</text>
+  <text x="270" y="746" text-anchor="middle" class="small">1 đến 64 beats hiển thị</text>
+  <line x1="165" y1="770" x2="375" y2="770" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="260" cy="770" r="15" fill="#38bdf8"/>
+
+  <rect x="462" y="675" width="310" height="120" class="mini"/>
+  <text x="617" y="715" text-anchor="middle" class="label">Beat Grid</text>
+  <text x="617" y="746" text-anchor="middle" class="small">Đường nhịp và thanh cụm</text>
+  <line x1="510" y1="770" x2="724" y2="770" class="grid"/>
+  <line x1="560" y1="755" x2="560" y2="790" class="grid"/>
+  <line x1="617" y1="748" x2="617" y2="795" class="bar"/>
+  <line x1="675" y1="755" x2="675" y2="790" class="grid"/>
+
+  <rect x="827" y="675" width="310" height="120" class="mini"/>
+  <text x="982" y="715" text-anchor="middle" class="label">Energy Color</text>
+  <text x="982" y="746" text-anchor="middle" class="small">Màu theo tần số âm thanh</text>
+  <rect x="885" y="765" width="60" height="18" rx="9" fill="#ef4444"/>
+  <rect x="952" y="765" width="60" height="18" rx="9" fill="#facc15"/>
+  <rect x="1019" y="765" width="60" height="18" rx="9" fill="#22d3ee"/>
+
+  <rect x="1174" y="675" width="310" height="120" class="mini"/>
+  <text x="1329" y="715" text-anchor="middle" class="label">Cuộn tự động</text>
+  <text x="1329" y="746" text-anchor="middle" class="small">Waveform chạy, playhead đứng yên</text>
+  <path d="M1245 772 L1378 772" class="arrow"/>
+  <line x1="1329" y1="750" x2="1329" y2="792" stroke="#ffffff" stroke-width="6"/>
+
+  <text x="800" y="850" text-anchor="middle" class="subtitle">Ý nghĩa: DJ nhìn nhanh hai bài nhạc, so beat chính xác và chuẩn bị điểm mix tiếp theo.</text>
+</svg>
